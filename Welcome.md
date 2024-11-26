@@ -1,4 +1,4 @@
-Welcome to the Expense Tracker Dashboard wiki!
+## Welcome to the Expense Tracker Dashboard wiki!
 
 
 
