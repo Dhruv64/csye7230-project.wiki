@@ -20,3 +20,7 @@
 2. Create a new Clerk application in the Clerk dashboard.
 3. Copy the Publishable Key and Secret Key from the Clerk dashboard.
 4. Create a .env.local file in your Next.js project root and add the keys:
+
+```bash
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_publishable_key
+CLERK_SECRET_KEY=your_secret_key
