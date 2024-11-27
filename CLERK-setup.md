@@ -3,13 +3,13 @@
 
 # Setting up Clerk with Next.js and Webhooks on Render.com
 
-## 1. Create a Clerk Account
+## Create a Clerk Account
 
 1. Go to the Clerk website (https://clerk.com/).
 2. Click on "Sign Up" or "Get Started" to create a new account.
 3. Follow the registration process, providing necessary information.
 
-## 2. Set up Clerk in Next.js
+## Set up Clerk in Next.js
 
 1. Install the Clerk Next.js package:
    ```bash
