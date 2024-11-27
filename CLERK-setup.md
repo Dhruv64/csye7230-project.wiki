@@ -14,3 +14,9 @@
 1. Install the Clerk Next.js package:
    ```bash
    npm install @clerk/nextjs
+
+
+
+## 3. Create a new Clerk application in the Clerk dashboard.
+## 4. Copy the Publishable Key and Secret Key from the Clerk dashboard.
+## 5. Create a .env.local file in your Next.js project root and add the keys:
