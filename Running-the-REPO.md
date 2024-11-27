@@ -6,7 +6,7 @@ git clone https://github.com/Dhruv64/csye7230-project.git
 
 
 
-#### .env.local
+#### copy the path variables below and create a .env.local (in the root directory )
 ```
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
 CLERK_SECRET_KEY=
